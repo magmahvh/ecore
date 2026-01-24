@@ -1,15 +1,13 @@
-package ru.magmabtw.eCore.modules.serverbroadcast;
+package ru.magmabtw.eCore.modules.broadcast;
 
 import redis.clients.jedis.Jedis;
 import redis.clients.jedis.JedisPubSub;
 import ru.magmabtw.eCore.ECore;
 import ru.magmabtw.eCore.modules.BaseModule;
-import ru.magmabtw.eCore.modules.serverbroadcast.commands.ServerBroadcastCommand;
+import ru.magmabtw.eCore.modules.broadcast.commands.ServerBroadcastCommand;
 import ru.magmabtw.eCore.utils.config.Config;
 
-import java.util.Arrays;
 import java.util.concurrent.CompletableFuture;
-import java.util.stream.Collectors;
 
 public class ServerBroadcast extends BaseModule {
     Thread thread;

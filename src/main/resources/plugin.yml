@@ -20,3 +20,9 @@ commands:
     description: clear inventory
     aliases: [ cls ]
     permission: ecore.clear
+  spawn:
+    description: teleport to spawn
+    permission: ecore.spawn
+  setspawn:
+    description: set a spawn
+    permission: ecore.spawn.set

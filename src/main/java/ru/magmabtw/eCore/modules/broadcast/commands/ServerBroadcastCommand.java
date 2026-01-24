@@ -1,4 +1,4 @@
-package ru.magmabtw.eCore.modules.serverbroadcast.commands;
+package ru.magmabtw.eCore.modules.broadcast.commands;
 
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandSender;
@@ -6,7 +6,7 @@ import org.jetbrains.annotations.NotNull;
 import ru.magmabtw.eCore.ECore;
 import ru.magmabtw.eCore.modules.BaseCommand;
 import ru.magmabtw.eCore.modules.BaseModule;
-import ru.magmabtw.eCore.modules.serverbroadcast.ServerBroadcast;
+import ru.magmabtw.eCore.modules.broadcast.ServerBroadcast;
 import ru.magmabtw.eCore.utils.config.Config;
 
 import java.util.Arrays;

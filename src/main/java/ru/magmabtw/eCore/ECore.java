@@ -5,7 +5,8 @@ import org.bukkit.plugin.java.JavaPlugin;
 import ru.magmabtw.eCore.modules.BaseModule;
 import ru.magmabtw.eCore.modules.broadcast.Broadcast;
 import ru.magmabtw.eCore.modules.clear.Clear;
-import ru.magmabtw.eCore.modules.serverbroadcast.ServerBroadcast;
+import ru.magmabtw.eCore.modules.broadcast.ServerBroadcast;
+import ru.magmabtw.eCore.modules.spawn.Spawn;
 import ru.magmabtw.eCore.modules.whitelist.Whitelist;
 import ru.magmabtw.eCore.utils.database.Database;
 import ru.magmabtw.eCore.utils.database.RedisManager;
@@ -34,7 +35,6 @@ public final class ECore extends JavaPlugin {
         globalDatabase = new Database(getDataFolder().getAbsolutePath() + "\\..\\..\\..\\ecore\\storage.db");
         globalDatabase.initializeGlobal();
         redisManager = new RedisManager("127.0.0.1", 6379, null);
-
         getLogger().info("SQLite connected!");
 
         this.initModules();
@@ -51,7 +51,8 @@ public final class ECore extends JavaPlugin {
             new Whitelist(this),
             new Broadcast(this),
             new ServerBroadcast(this),
-            new Clear(this)
+            new Clear(this),
+            new Spawn(this)
         ));
 
         modules.forEach(module -> {

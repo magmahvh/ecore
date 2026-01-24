@@ -32,3 +32,17 @@ modules:
       notFound: "§cОшибка: §fИгрок не найден!"
       success: "§aУспех: §fВаш инвентарь очищен!"
       successOther: "§aУспех: §fИнвентарь игрока §e%player%§f очищен!"
+  spawn:
+    world: "world"
+    x: 0
+    y: 0
+    z: 0
+    yaw: 0
+    pitch: 0
+    messages:
+      notPlayer: "§cОшибка: §fИспользовать можно только игрокам!"
+      success: "§aУспех: §fВы успешно телепортированы!"
+  setspawn:
+    messages:
+      notPlayer: "§cОшибка: §fИспользовать можно только игрокам!"
+      success: "§aУспех: §fСпавн успешно установлен на координаты: §ex:%x% y:%y% z:%z%§f, углы обзора: §ey:%yaw% p:%pitch%§f!"
