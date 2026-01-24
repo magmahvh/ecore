@@ -1,0 +1,22 @@
+name: ECore
+version: '1.0'
+main: ru.magmabtw.eCore.ECore
+api-version: '1.21'
+
+commands:
+  wl:
+    description: whitelist
+    aliases: [ whitelist ]
+    permission: ecore.whitelist
+  broadcast:
+    description: notify users
+    aliases: [ bc ]
+    permission: ecore.broadcast
+  serverbroadcast:
+    description: notify users on all servers
+    aliases: [ sbc, sbroadcast ]
+    permission: ecore.serverbroadcast
+  clear:
+    description: clear inventory
+    aliases: [ cls ]
+    permission: ecore.clear

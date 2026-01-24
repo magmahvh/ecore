@@ -1,0 +1,34 @@
+messages:
+  unknownSubcommand: "§cОшибка: §fНеизвестная подкоманда"
+modules:
+  whitelist:
+    enabled: true
+    messages:
+      player: "§cОшибка: §fУкажите никнейм игрока"
+      use: "§cОшибка: §fИспользуйте: /wl <add|remove|list|on|off> <игрок>"
+      add: "§aУспех: §fИгрок §e%player% §fдобавлен в вайтлист!"
+      addError: "§cОшибка: §fИгрок уже в вайтлисте"
+      remove: "§aУспех: §fИгрок §e%player% §fудален из вайтлиста!"
+      removeError: "§cОшибка: §fИгрок не в вайтлисте"
+      listStatus: "§aСтатус: %status%"
+      list: "§aСписок игроков: %list%"
+      enabled: "§aУспех: §fВайтлист §aвключен§f!"
+      disabled: "§aУспех: §fВайтлист §cвыключен§f!"
+  broadcast:
+    messages:
+      use: "§cОшибка: §fИспользуйте: /bc <message>"
+      success: "§aУспех: §fСообщение отправлено!"
+      messageTitle: "§d§l[ОБЪЯВЛЕНИЕ]"
+      messagePrefix: "§f"
+  serverbroadcast:
+    messages:
+      use: "§cОшибка: §fИспользуйте: /sbc <message>"
+      success: "§aУспех: §fСообщение отправлено на все сервера!"
+      messageTitle: "§d§l[ОБЪЯВЛЕНИЕ]"
+      messagePrefix: "§f"
+  clear:
+    messages:
+      use: "§cОшибка: §fИспользуйте: /cls <player>"
+      notFound: "§cОшибка: §fИгрок не найден!"
+      success: "§aУспех: §fВаш инвентарь очищен!"
+      successOther: "§aУспех: §fИнвентарь игрока §e%player%§f очищен!"
