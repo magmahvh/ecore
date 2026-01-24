@@ -6,8 +6,14 @@ import ru.magmabtw.eCore.modules.BaseModule;
 import ru.magmabtw.eCore.modules.broadcast.Broadcast;
 import ru.magmabtw.eCore.modules.clear.Clear;
 import ru.magmabtw.eCore.modules.broadcast.ServerBroadcast;
+import ru.magmabtw.eCore.modules.feed.Feed;
+import ru.magmabtw.eCore.modules.gamemode.Gamemode;
+import ru.magmabtw.eCore.modules.give.Give;
+import ru.magmabtw.eCore.modules.god.God;
+import ru.magmabtw.eCore.modules.heal.Heal;
 import ru.magmabtw.eCore.modules.spawn.Spawn;
 import ru.magmabtw.eCore.modules.whitelist.Whitelist;
+import ru.magmabtw.eCore.modules.perms.Perms;
 import ru.magmabtw.eCore.utils.database.Database;
 import ru.magmabtw.eCore.utils.database.RedisManager;
 
@@ -52,7 +58,13 @@ public final class ECore extends JavaPlugin {
             new Broadcast(this),
             new ServerBroadcast(this),
             new Clear(this),
-            new Spawn(this)
+            new Spawn(this),
+            new Give(this),
+            new Heal(this),
+            new Feed(this),
+            new God(this),
+            new Gamemode(this),
+            new Perms(this)
         ));
 
         modules.forEach(module -> {

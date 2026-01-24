@@ -27,7 +27,7 @@ public class ClearCommand extends BaseCommand {
         if (args.length >= 1 && sender.hasPermission("ecore.clear.other")) {
             Player player = Bukkit.getServer().getPlayer(args[0]);
             if (player == null) {
-                sender.sendMessage(Config.getTranslate(getCore(), "modules.clear.messages.notFound"));
+                sender.sendMessage(Config.getTranslate(getCore(), "messages.errorPlayer"));
                 return true;
             }
             player.getInventory().clear();

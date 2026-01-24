@@ -1,37 +1,38 @@
 messages:
-  unknownSubcommand: "§cОшибка: §fНеизвестная подкоманда"
+  unknownSubcommand: "§c✘ §fНеизвестная подкоманда"
+  errorPlayer: "§c✘ §fИгрок не найден"
+  noPermission: "§c✘ §fУ вас недостаточно прав"
 modules:
   whitelist:
     enabled: true
     messages:
-      player: "§cОшибка: §fУкажите никнейм игрока"
-      use: "§cОшибка: §fИспользуйте: /wl <add|remove|list|on|off> <игрок>"
-      add: "§aУспех: §fИгрок §e%player% §fдобавлен в вайтлист!"
-      addError: "§cОшибка: §fИгрок уже в вайтлисте"
-      remove: "§aУспех: §fИгрок §e%player% §fудален из вайтлиста!"
-      removeError: "§cОшибка: §fИгрок не в вайтлисте"
+      player: "§c✘ §fУкажите никнейм игрока"
+      use: "§c✘ §fИспользуйте: /wl <add|remove|list|on|off> <игрок>"
+      add: "§a✔ §fИгрок §e%player% §fдобавлен в вайтлист"
+      addError: "§c✘ §fИгрок уже в вайтлисте"
+      remove: "§a✔ §fИгрок §e%player% §fудален из вайтлиста"
+      removeError: "§c✘ §fИгрок не в вайтлисте"
       listStatus: "§aСтатус: %status%"
       list: "§aСписок игроков: %list%"
-      enabled: "§aУспех: §fВайтлист §aвключен§f!"
-      disabled: "§aУспех: §fВайтлист §cвыключен§f!"
+      enabled: "§a✔ §fВайтлист §aвключен§f"
+      disabled: "§a✔ §fВайтлист §cвыключен§f"
   broadcast:
     messages:
-      use: "§cОшибка: §fИспользуйте: /bc <message>"
-      success: "§aУспех: §fСообщение отправлено!"
+      use: "§c✘ §fИспользуйте: /bc <message>"
+      success: "§a✔ §fСообщение отправлено"
       messageTitle: "§d§l[ОБЪЯВЛЕНИЕ]"
       messagePrefix: "§f"
   serverbroadcast:
     messages:
-      use: "§cОшибка: §fИспользуйте: /sbc <message>"
-      success: "§aУспех: §fСообщение отправлено на все сервера!"
+      use: "§c✘ §fИспользуйте: /sbc <message>"
+      success: "§a✔ §fСообщение отправлено на все сервера"
       messageTitle: "§d§l[ОБЪЯВЛЕНИЕ]"
       messagePrefix: "§f"
   clear:
     messages:
-      use: "§cОшибка: §fИспользуйте: /cls <player>"
-      notFound: "§cОшибка: §fИгрок не найден!"
-      success: "§aУспех: §fВаш инвентарь очищен!"
-      successOther: "§aУспех: §fИнвентарь игрока §e%player%§f очищен!"
+      use: "§c✘ §fИспользуйте: /cls <player>"
+      success: "§a✔ §fВаш инвентарь очищен"
+      successOther: "§a✔ §fИнвентарь игрока §e%player%§f очищен"
   spawn:
     world: "world"
     x: 0
@@ -40,9 +41,71 @@ modules:
     yaw: 0
     pitch: 0
     messages:
-      notPlayer: "§cОшибка: §fИспользовать можно только игрокам!"
-      success: "§aУспех: §fВы успешно телепортированы!"
+      notPlayer: "§c✘ §fИспользовать можно только игрокам"
+      success: "§a✔ §fВы успешно телепортированы"
   setspawn:
     messages:
-      notPlayer: "§cОшибка: §fИспользовать можно только игрокам!"
-      success: "§aУспех: §fСпавн успешно установлен на координаты: §ex:%x% y:%y% z:%z%§f, углы обзора: §ey:%yaw% p:%pitch%§f!"
+      notPlayer: "§c✘ §fИспользовать можно только игрокам"
+      success: "§a✔ §fСпавн успешно установлен на координаты: §ex:%x% y:%y% z:%z%§f, углы обзора: §ey:%yaw% p:%pitch%§f"
+  give:
+    blacklist-mask:
+      - "egg"
+    messages:
+      notPlayer: "§c✘ §fИспользовать можно только игрокам"
+      use: "§c✘ §fИспользуйте: /give <item> <count>"
+      error: "§c✘ §fПредмет не найден"
+      blacklisted: "§c✘ §fУ вас нет прав для получения данного типа предметов"
+      success: "§a✔ §fВы получили §e%item% §fx§e%count%"
+      successOther: "§a✔ §fВы выдали §e%item% §fx§e%count% §fигроку §e%player%"
+  heal:
+    messages:
+      success: "§a✔ §fВы были излечены"
+      successOther: "§a✔ §fВы излечили игрока §e%player%"
+  feed:
+    messages:
+      success: "§a✔ §fВы утолили голод"
+      successOther: "§a✔ §fВы утолили голод игроку §e%player%"
+  god:
+    messages:
+      enabled: "§a✔ §fРежим бога §aвключен"
+      disabled: "§a✔ §fРежим бога §cвыключен"
+      enabledOther: "§a✔ §fРежим бога для §e%player% §aвключен"
+      disabledOther: "§a✔ §fРежим бога для §e%player% §cвыключен"
+  gamemode:
+    messages:
+      use: "§c✘ §fИспользование: /gamemode <mode>"
+      consoleUse: "§c✘ §fИспользование: /gamemode <mode> <player>"
+      errorMode: "§c✘ §fРежим игры не найден"
+      success: "§a✔ §fВаш режим изменен на §e%mode%"
+      successOther: "§a✔ §fВы изменили режим игроку §e%player% §fна §e%mode%"
+      targetNotify: "§a✔ §fВаш игровой режим был изменен на §e%mode%"
+  perms:
+    messages:
+      use: "§c✘ §fИспользуйте: /perms <user|group|refresh> ..."
+      refreshOne: "§a✔ §fПрава игрока §e%player% §fобновлены"
+      refreshAll: "§a✔ §fПрава всех онлайн игроков обновлены"
+      unknownSubcommand: "§c✘ §fНеизвестная подкоманда"
+      error: "§c✘ §fОшибка: %error%"
+      userUse: "§c✘ §fИспользуйте: /perms user <name|uuid> <parent|perm|info>"
+      playerNotFound: "§c✘ §fИгрок не найден"
+      userGroupUpdated: "§a✔ §fОсновная группа игрока обновлена"
+      userPermUse: "§c✘ §fИспользуйте: /perms user <name> perm <add|remove|list> <...>"
+      userPermAdded: "§a✔ §fПраво §e%permission% §fвыдано"
+      userPermRemoved: "§a✔ §fПраво §e%permission% §fубрано"
+      userPermList: "§aПрава игрока §e%player%§f: %list%"
+      userInfo: "§eИгрок: §a%player% §7Группа: §a%group% §7Права: §a%count%"
+      groupUse: "§c✘ §fИспользуйте: /perms group <create|delete|list|perm|parent|meta> ..."
+      groupCreated: "§a✔ §fГруппа §e%group% §fсоздана"
+      groupCreateError: "§c✘ §fНе удалось создать группу или она уже существует"
+      groupDeleted: "§a✔ §fГруппа §e%group% §fудалена"
+      groupDeleteError: "§c✘ §fНе удалось удалить группу"
+      groupList: "§aСписок групп: %list%"
+      groupPermUse: "§c✘ §fИспользуйте: /perms group perm <add|remove|list> ..."
+      groupPermAdded: "§a✔ §fПраво §e%permission% §fдобавлено группе §e%group%"
+      groupPermRemoved: "§a✔ §fПраво §e%permission% §fудалено у группы §e%group%"
+      groupPermList: "§aПрава группы §e%group%§f: %list%"
+      groupParentUse: "§c✘ §fИспользуйте: /perms group parent <add|remove|list> <child> [parent]"
+      groupParentDone: "§a✔ §fНаследование обновлено"
+      groupParentList: "§aРодители группы §e%group%§f: %list%"
+      groupMetaUse: "§c✘ §fИспользуйте: /perms group meta set <group> <prefix|suffix|weight> <value>"
+      groupMetaUpdated: "§a✔ §fМетаданные группы обновлены"

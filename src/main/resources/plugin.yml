@@ -6,23 +6,49 @@ api-version: '1.21'
 commands:
   wl:
     description: whitelist
-    aliases: [ whitelist ]
+    aliases: [ whitelist, ewhitelist, ewl ]
     permission: ecore.whitelist
   broadcast:
     description: notify users
-    aliases: [ bc ]
+    aliases: [ bc, ebroadcast, ebc ]
     permission: ecore.broadcast
   serverbroadcast:
     description: notify users on all servers
-    aliases: [ sbc, sbroadcast ]
+    aliases: [ sbc, sbroadcast, eserverbroadcast, esbc, esbroadcast ]
     permission: ecore.serverbroadcast
   clear:
     description: clear inventory
-    aliases: [ cls ]
+    aliases: [ cls, eclear, ecls ]
     permission: ecore.clear
   spawn:
     description: teleport to spawn
+    aliases: [ espawn ]
     permission: ecore.spawn
   setspawn:
     description: set a spawn
+    aliases: [ esetspawn ]
     permission: ecore.spawn.set
+  give:
+    description: give a item
+    aliases: [ g, egive ]
+    permission: ecore.give
+  heal:
+    description: heal player
+    aliases: [ eheal ]
+    permission: ecore.heal
+  feed:
+    description: feed player
+    aliases: [ efeed ]
+    permission: ecore.feed
+  god:
+    description: god mode
+    aliases: [ egod ]
+    permission: ecore.god
+  gamemode:
+    description: gamemode change
+    aliases: [ gm, egm, egamemode ]
+    permission: ecore.gamemode
+  perms:
+    description: manage permissions (LuckPerms-like)
+    aliases: [ lp, eperms ]
+    permission: ecore.perms
